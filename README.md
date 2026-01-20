@@ -1,4 +1,4 @@
-# Day-8-Project
+# Project 8
 
 ## Caesar Cipher Encoder/Decoder
 
